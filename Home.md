@@ -1,0 +1,8 @@
+Welcome to the Sentiment Analysis on UP-related Communities in Facebook and Twitter Using Hadoop wiki! This is a wiki to provide the information regarding the steps needed to create the Special Problem. Assuming that you already have an account in P2C, otherwise you need to request for one.
+
+
+* Creating a virtual machine instance in Peak-Two Cloud(P2C) and connecting to it through SSH:
+    1.  Go to main portal of P2C at http://10.0.3.101/horizon. Enter your username and password.![](https://631499cf-a-62cb3a1a-s-sites.googlegroups.com/site/icssystemsresearch/projects/peak-two-cloud/peak-two-cloud-resources/user-guide/username-password.png?attachauth=ANoY7cpRPig24okrzhF9KT5pwlqiGlu5oWLCNfBZGZxa7IwQ1WGCWzWCtulBUz8upQjZiUc0Ld9BQkBxdF74s-5r-HpESTvpQWuyPtbuxj6Ff-JMVFJsEtKVA1BaEmoRSUwpQfQitATiHrQDrrZSR8c_JbFP69_1BpJcUvgLWIymouhEve_eNls8TyYUlHuEEExX0TYjiT6Zp9-6QW5tXR6jjKlkOZRr6lSwk48Yh8rzOxod-qSW2P0IzAdTPIwTsyHvnSV3w410qblHKGVZz_Sk63weMke1deNPpwkEdHkUSV8fHY7hPOi24AIFoCqYHcPF1iEKlscO&attredirects=0)
+    2. The main dashboard interface after successful login is shown below.![](https://631499cf-a-62cb3a1a-s-sites.googlegroups.com/site/icssystemsresearch/projects/peak-two-cloud/peak-two-cloud-resources/user-guide/dashboard-main.png?attachauth=ANoY7cqZcbenzo7B6ZROAjuDUxTuF-_YUOGp1BF1Hy101qbOpkxCrkBExsaDrpW8i2yy4VBUbvHTyUdhfenM_KUTCvtoimQ_4sf0oUz09XpmLLkRh-GTxPYE-dMKqZ9aFJNuuuliXVF1LYdaCJqd4vlBYrt147QQbHty0EtDaB9SL_91Llx-QJvMq4tgbpTRIlLuW-If8mMwM-yQaaDXj3OHFpCfSYxYP55MMkUrp5qXT1_2smYnLGar--WB7jBGWpvll0cVK17afHuIpmCyn56yZWVLkH1Pd2-_zMQxPOPFVjvWHK3rGq03PJN_HWOuruUxS80L0u-a&attredirects=0)
+    3. 
+ 
