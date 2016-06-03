@@ -1,4 +1,3 @@
-Running Naive Bayes / Dictionary Based
 1     Run start-all.sh
 2     make directories(hadoop fs -mkdir path) /user/ubuntu/dictionary /user/ubuntu/dataset /user/ubuntu/Final/Final
 3     put into hdfs(hadoop fs -put file)
