@@ -1,4 +1,5 @@
-1.     Create 4 instances in P2C(http://srg.ics.uplb.edu.ph/projects/peak-two-cloud/peak-two-cloud-resources/user-guide). 1 Masternode 3 Slavenodes
+1.     Create 4 instances in P2C(http://srg.ics.uplb.edu.ph/projects/peak-two-cloud/peak-two-cloud-resources/user-guide). 
+       masternode, slavenode1, slavenode2, slavenode3
 2.     Edit all the /etc/hosts with all the ip-addresses of each instance
 3.     Extract hadoop-2.7.2 in /usr/local/hadoop for Masternode, and Slavenodes
 4.     make ssh passwordless for each instance
