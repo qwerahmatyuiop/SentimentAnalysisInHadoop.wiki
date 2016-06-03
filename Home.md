@@ -1,8 +1,33 @@
 Welcome to the Sentiment Analysis on UP-related Communities in Facebook and Twitter Using Hadoop wiki! This is a wiki to provide the information regarding the steps needed to create the Special Problem. Assuming that you already have an account in P2C, otherwise you need to request for one.
 
 
-* Creating a virtual machine instance in Peak-Two Cloud(P2C) and connecting to it through SSH:
-    1.  Go to main portal of P2C at http://10.0.3.101/horizon. Enter your username and password.![](https://631499cf-a-62cb3a1a-s-sites.googlegroups.com/site/icssystemsresearch/projects/peak-two-cloud/peak-two-cloud-resources/user-guide/username-password.png?attachauth=ANoY7cpRPig24okrzhF9KT5pwlqiGlu5oWLCNfBZGZxa7IwQ1WGCWzWCtulBUz8upQjZiUc0Ld9BQkBxdF74s-5r-HpESTvpQWuyPtbuxj6Ff-JMVFJsEtKVA1BaEmoRSUwpQfQitATiHrQDrrZSR8c_JbFP69_1BpJcUvgLWIymouhEve_eNls8TyYUlHuEEExX0TYjiT6Zp9-6QW5tXR6jjKlkOZRr6lSwk48Yh8rzOxod-qSW2P0IzAdTPIwTsyHvnSV3w410qblHKGVZz_Sk63weMke1deNPpwkEdHkUSV8fHY7hPOi24AIFoCqYHcPF1iEKlscO&attredirects=0)
-    2. The main dashboard interface after successful login is shown below.![](https://631499cf-a-62cb3a1a-s-sites.googlegroups.com/site/icssystemsresearch/projects/peak-two-cloud/peak-two-cloud-resources/user-guide/dashboard-main.png?attachauth=ANoY7cqZcbenzo7B6ZROAjuDUxTuF-_YUOGp1BF1Hy101qbOpkxCrkBExsaDrpW8i2yy4VBUbvHTyUdhfenM_KUTCvtoimQ_4sf0oUz09XpmLLkRh-GTxPYE-dMKqZ9aFJNuuuliXVF1LYdaCJqd4vlBYrt147QQbHty0EtDaB9SL_91Llx-QJvMq4tgbpTRIlLuW-If8mMwM-yQaaDXj3OHFpCfSYxYP55MMkUrp5qXT1_2smYnLGar--WB7jBGWpvll0cVK17afHuIpmCyn56yZWVLkH1Pd2-_zMQxPOPFVjvWHK3rGq03PJN_HWOuruUxS80L0u-a&attredirects=0)
-    3. 
- 
+* Author: Rahmat Peter I. Dabalos
+
+README:
+
+Setup Hadoop: 
+1. Create 4 instances in P2C(http://srg.ics.uplb.edu.ph/projects/peak-two-cloud/peak-two-cloud-resources/user-guide). 1 Masternode 3 Slavenodes 
+2. Edit all the /etc/hosts with all the ip-addresses of each instance 
+3. Extract hadoop-2.7.2 in /usr/local/hadoop for Masternode, and Slavenodes 
+4. make ssh passwordless for each instance 
+5. put into .bashrc the bin path of hadoop 
+6. Configure Hadoop config files: follow instructions from : http://chaalpritam.blogspot.com/2015/05/hadoop-270-single-node-cluster-setup-on.html
+
+Running Naive Bayes / Dictionary Based 
+1. Run start-all.sh 
+2. make directories(hadoop fs -mkdir path) /user/ubuntu/dictionary /user/ubuntu/dataset /user/ubuntu/Final/Final 
+3. put into hdfs(hadoop fs -put file) 
+   1. hadoop fs -put negative-words-combined.text /user/ubuntu/dictionary/ 
+   2. hadoop fs -put positive-words-combined.text /user/ubuntu/dictionary/ 
+   3. hadoop fs -put stop-words.text /user/ubuntu/dictionary/ 
+   4. hadoop fs -put positive-text negative-text /user/ubuntu/dataset 
+   5. hadoop fs -put finalData /user/ubuntu/Final/Final 
+4. run ./compileandrun.sh from either bayes(Naive Bayes) or wordcountprof(Dictionary Based) folder 
+5. results will be in hdfs /user/ubuntu/output/ for Dictionary Based and /user/ubuntu/output2/ for Naive Bayes
+
+Gathering Data:
+
+1. Rfacebook: follow instructions from this link: http://pablobarbera.com/blog/archives/3.html
+2. twitteR: follow instruction from this link: http://www.r-bloggers.com/getting-started-with-twitter-in-r/
+3. Apache Flume and Apache Hive: from this link: http://www.thecloudavenue.com/2013/03/analyse-tweets-using-flume-hadoop-and.html
+WordCloud tool: tagul.com Bell Curve Plot: used excel
